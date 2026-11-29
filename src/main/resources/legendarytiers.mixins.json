@@ -1,21 +1,11 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "com.example.legendarytiers.mixin",
+  "package": "com.t3wm0n.rpgit.mixin",
   "compatibilityLevel": "JAVA_21",
   "refmap": "legendarytiers.mixins.refmap.json",
   "mixins": [
-    "SlotMixin",
-    "CraftingResultSlotMixin",
-    "CraftingMenuQuickMoveMixin",
-    "MerchantResultSlotMixin",
-    "MerchantMenuQuickMoveMixin",
-    "GenericContainerMenuQuickMoveMixin",
-    "ItemMaxDamageMixin",
-    "LootTableFillMixin",
-    "AnvilMenuMixin",
-    "ItemBreakMixin",
-    "ArrowMixin"
+    "ItemBreakMixin"
   ],
   "client": [],
   "server": []
