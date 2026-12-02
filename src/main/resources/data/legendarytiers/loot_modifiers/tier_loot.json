@@ -1,0 +1,19 @@
+{
+  "type": "legendarytiers:tier_loot",
+  "conditions": [],
+  "containers_only": true,
+  "stencil_chance": 0.05,
+  "demon_chance": 0.03,
+  "demon_loot_tables": [
+    "minecraft:chests/simple_dungeon",
+    "minecraft:chests/stronghold_*",
+    "minecraft:chests/ancient_city*",
+    "minecraft:chests/bastion_*",
+    "minecraft:chests/end_city_treasure",
+    "minecraft:chests/nether_bridge",
+    "minecraft:chests/woodland_mansion",
+    "minecraft:chests/trial_chambers/*",
+    "minecraft:chests/jungle_temple",
+    "minecraft:chests/desert_pyramid"
+  ]
+}
