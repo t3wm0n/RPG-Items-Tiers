@@ -1,70 +1,352 @@
 {
   "common": {
     "attributes": [
-      { "id": "legendarytiers:generic.bow_draw_speed", "weight": 3, "min": -0.15, "max": 0.05, "operation": "multiply_total" },
-      { "id": "legendarytiers:generic.arrow_damage",     "weight": 3, "min": -0.10, "max": 0.05, "operation": "multiply_total" },
-      { "id": "durability",                              "weight": 2, "min": -0.10, "max": 0.10, "operation": "multiply_total" },
-      { "id": "minecraft:generic.movement_speed",        "weight": 1, "min": -0.05, "max": 0.03, "operation": "multiply_total" },
-      { "id": "minecraft:generic.luck",                  "weight": 1, "min": -2,    "max": 1,    "operation": "addition" }
+      {
+        "id": "legendarytiers:generic.bow_draw_speed",
+        "weight": 3,
+        "min": -0.15,
+        "max": 0.05,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "legendarytiers:generic.arrow_damage",
+        "weight": 3,
+        "min": -0.1,
+        "max": 0.05,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "durability",
+        "weight": 2,
+        "min": -0.1,
+        "max": 0.1,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "minecraft:movement_speed",
+        "weight": 1,
+        "min": -0.05,
+        "max": 0.03,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "minecraft:luck",
+        "weight": 1,
+        "min": -2,
+        "max": 1,
+        "operation": "addition"
+      }
     ],
-    "min_attrs": 1, "max_attrs": 2
+    "min_attrs": 1,
+    "max_attrs": 2
   },
   "rare": {
     "attributes": [
-      { "id": "legendarytiers:generic.bow_draw_speed", "weight": 3, "min": -0.05, "max": 0.10, "operation": "multiply_total" },
-      { "id": "legendarytiers:generic.arrow_damage",   "weight": 3, "min": -0.05, "max": 0.10, "operation": "multiply_total" },
-      { "id": "durability",                            "weight": 2, "min": 0.05, "max": 0.15, "operation": "multiply_total" },
-      { "id": "minecraft:generic.movement_speed",      "weight": 1, "min": -0.02, "max": 0.05, "operation": "multiply_total" },
-      { "id": "minecraft:generic.luck",                "weight": 1, "min": 0,     "max": 1,    "operation": "addition" }
+      {
+        "id": "legendarytiers:generic.bow_draw_speed",
+        "weight": 3,
+        "min": -0.05,
+        "max": 0.1,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "legendarytiers:generic.arrow_damage",
+        "weight": 3,
+        "min": -0.05,
+        "max": 0.1,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "durability",
+        "weight": 2,
+        "min": 0.05,
+        "max": 0.15,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "minecraft:movement_speed",
+        "weight": 1,
+        "min": -0.02,
+        "max": 0.05,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "minecraft:luck",
+        "weight": 1,
+        "min": 0,
+        "max": 1,
+        "operation": "addition"
+      }
     ],
-    "min_attrs": 2, "max_attrs": 3
+    "min_attrs": 2,
+    "max_attrs": 3
   },
   "epic": {
     "attributes": [
-      { "id": "legendarytiers:generic.bow_draw_speed", "weight": 3, "min": 0.08, "max": 0.15, "operation": "multiply_total" },
-      { "id": "legendarytiers:generic.arrow_damage",   "weight": 3, "min": 0.05, "max": 0.15, "operation": "multiply_total" },
-      { "id": "durability",                            "weight": 2, "min": 0.07, "max": 0.20, "operation": "multiply_total" },
-      { "id": "minecraft:generic.movement_speed",      "weight": 1, "min": 0.00, "max": 0.08, "operation": "multiply_total" },
-      { "id": "minecraft:generic.luck",                "weight": 1, "min": 1,    "max": 2,    "operation": "addition" },
-      { "id": "legendarytiers:generic.crit_chance", "weight": 1, "min": 0.05, "max": 0.15, "operation": "addition" },
-      { "id": "legendarytiers:generic.crit_damage", "weight": 1, "min": 0.30, "max": 0.55, "operation": "addition" }
+      {
+        "id": "legendarytiers:generic.bow_draw_speed",
+        "weight": 3,
+        "min": 0.08,
+        "max": 0.15,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "legendarytiers:generic.arrow_damage",
+        "weight": 3,
+        "min": 0.05,
+        "max": 0.15,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "durability",
+        "weight": 2,
+        "min": 0.07,
+        "max": 0.2,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "minecraft:movement_speed",
+        "weight": 1,
+        "min": 0.0,
+        "max": 0.08,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "minecraft:luck",
+        "weight": 1,
+        "min": 1,
+        "max": 2,
+        "operation": "addition"
+      },
+      {
+        "id": "legendarytiers:crit_chance",
+        "weight": 1,
+        "min": 0.05,
+        "max": 0.15,
+        "operation": "addition"
+      },
+      {
+        "id": "legendarytiers:crit_damage",
+        "weight": 1,
+        "min": 0.3,
+        "max": 0.55,
+        "operation": "addition"
+      }
     ],
-    "min_attrs": 2, "max_attrs": 4
+    "min_attrs": 2,
+    "max_attrs": 4
   },
   "legendary": {
     "attributes": [
-      { "id": "legendarytiers:generic.bow_draw_speed", "weight": 3, "min": 0.15, "max": 0.30, "operation": "multiply_total" },
-      { "id": "legendarytiers:generic.arrow_damage",   "weight": 3, "min": 0.10, "max": 0.20, "operation": "multiply_total" },
-      { "id": "durability",                            "weight": 2, "min": 0.05, "max": 0.25, "operation": "multiply_total" },
-      { "id": "minecraft:generic.movement_speed",      "weight": 1, "min": 0.02, "max": 0.10, "operation": "multiply_total" },
-      { "id": "minecraft:generic.luck",                "weight": 1, "min": 1,    "max": 3,    "operation": "addition" },
-      { "id": "legendarytiers:generic.crit_chance", "weight": 1, "min": 0.15, "max": 0.30, "operation": "addition" },
-      { "id": "legendarytiers:generic.crit_damage", "weight": 1, "min": 0.40, "max": 0.70, "operation": "addition" }
+      {
+        "id": "legendarytiers:generic.bow_draw_speed",
+        "weight": 3,
+        "min": 0.15,
+        "max": 0.3,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "legendarytiers:generic.arrow_damage",
+        "weight": 3,
+        "min": 0.1,
+        "max": 0.2,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "durability",
+        "weight": 2,
+        "min": 0.05,
+        "max": 0.25,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "minecraft:movement_speed",
+        "weight": 1,
+        "min": 0.02,
+        "max": 0.1,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "minecraft:luck",
+        "weight": 1,
+        "min": 1,
+        "max": 3,
+        "operation": "addition"
+      },
+      {
+        "id": "legendarytiers:crit_chance",
+        "weight": 1,
+        "min": 0.15,
+        "max": 0.3,
+        "operation": "addition"
+      },
+      {
+        "id": "legendarytiers:crit_damage",
+        "weight": 1,
+        "min": 0.4,
+        "max": 0.7,
+        "operation": "addition"
+      }
     ],
-    "min_attrs": 3, "max_attrs": 4
+    "min_attrs": 3,
+    "max_attrs": 4
   },
   "mythic": {
     "attributes": [
-      { "id": "legendarytiers:generic.bow_draw_speed", "weight": 3, "min": 0.25, "max": 0.45, "operation": "multiply_total" },
-      { "id": "legendarytiers:generic.arrow_damage",   "weight": 3, "min": 0.15, "max": 0.30, "operation": "multiply_total" },
-      { "id": "durability",                            "weight": 2, "min": 0.15, "max": 0.35, "operation": "multiply_total" },
-      { "id": "minecraft:generic.movement_speed",      "weight": 1, "min": 0.05, "max": 0.12, "operation": "multiply_total" },
-      { "id": "minecraft:generic.luck",                "weight": 1, "min": 2,    "max": 4,    "operation": "addition" },
-      { "id": "legendarytiers:generic.crit_chance", "weight": 1, "min": 0.30, "max": 0.45, "operation": "addition" },
-      { "id": "legendarytiers:generic.crit_damage", "weight": 1, "min": 0.65, "max": 1.00, "operation": "addition" }
+      {
+        "id": "legendarytiers:generic.bow_draw_speed",
+        "weight": 3,
+        "min": 0.25,
+        "max": 0.45,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "legendarytiers:generic.arrow_damage",
+        "weight": 3,
+        "min": 0.15,
+        "max": 0.3,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "durability",
+        "weight": 2,
+        "min": 0.15,
+        "max": 0.35,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "minecraft:movement_speed",
+        "weight": 1,
+        "min": 0.05,
+        "max": 0.12,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "minecraft:luck",
+        "weight": 1,
+        "min": 2,
+        "max": 4,
+        "operation": "addition"
+      },
+      {
+        "id": "legendarytiers:crit_chance",
+        "weight": 1,
+        "min": 0.3,
+        "max": 0.45,
+        "operation": "addition"
+      },
+      {
+        "id": "legendarytiers:crit_damage",
+        "weight": 1,
+        "min": 0.65,
+        "max": 1.0,
+        "operation": "addition"
+      }
     ],
-    "min_attrs": 3, "max_attrs": 5
+    "min_attrs": 3,
+    "max_attrs": 5
   },
   "divine": {
     "attributes": [
-      { "id": "legendarytiers:generic.bow_draw_speed", "weight": 3, "min": 0.45, "max": 0.70, "operation": "multiply_total" },
-      { "id": "legendarytiers:generic.arrow_damage",   "weight": 3, "min": 0.25, "max": 0.50, "operation": "multiply_total" },
-      { "id": "durability",                            "weight": 2, "min": 0.20, "max": 0.50, "operation": "multiply_total" },
-      { "id": "minecraft:generic.movement_speed",      "weight": 1, "min": 0.15, "max": 0.25, "operation": "multiply_total" },
-      { "id": "minecraft:generic.luck",                "weight": 1, "min": 3,    "max": 5,    "operation": "addition" },
-      { "id": "legendarytiers:generic.crit_chance", "weight": 1, "min": 0.45, "max": 0.65, "operation": "addition" },
-      { "id": "legendarytiers:generic.crit_damage", "weight": 1, "min": 0.85, "max": 1.50, "operation": "addition" }
+      {
+        "id": "legendarytiers:generic.bow_draw_speed",
+        "weight": 3,
+        "min": 0.45,
+        "max": 0.7,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "legendarytiers:generic.arrow_damage",
+        "weight": 3,
+        "min": 0.25,
+        "max": 0.5,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "durability",
+        "weight": 2,
+        "min": 0.2,
+        "max": 0.5,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "minecraft:movement_speed",
+        "weight": 1,
+        "min": 0.15,
+        "max": 0.25,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "minecraft:luck",
+        "weight": 1,
+        "min": 3,
+        "max": 5,
+        "operation": "addition"
+      },
+      {
+        "id": "legendarytiers:crit_chance",
+        "weight": 1,
+        "min": 0.45,
+        "max": 0.65,
+        "operation": "addition"
+      },
+      {
+        "id": "legendarytiers:crit_damage",
+        "weight": 1,
+        "min": 0.85,
+        "max": 1.5,
+        "operation": "addition"
+      }
     ],
-    "min_attrs": 4, "max_attrs": 6
+    "min_attrs": 4,
+    "max_attrs": 6
+  },
+  "demon": {
+    "min_attrs": 1,
+    "max_attrs": 1,
+    "attributes": [
+      {
+        "id": "legendarytiers:generic.bow_draw_speed",
+        "weight": 1,
+        "min": 1.4,
+        "max": 1.4,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "legendarytiers:generic.arrow_damage",
+        "weight": 1,
+        "min": 1.0,
+        "max": 1.0,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "minecraft:movement_speed",
+        "weight": 1,
+        "min": 0.5,
+        "max": 0.5,
+        "operation": "multiply_total"
+      },
+      {
+        "id": "minecraft:luck",
+        "weight": 1,
+        "min": 10,
+        "max": 10,
+        "operation": "addition"
+      },
+      {
+        "id": "legendarytiers:crit_chance",
+        "weight": 1,
+        "min": 1.0,
+        "max": 1.0,
+        "operation": "addition"
+      },
+      {
+        "id": "legendarytiers:crit_damage",
+        "weight": 1,
+        "min": 3.0,
+        "max": 3.0,
+        "operation": "addition"
+      }
+    ]
   }
 }

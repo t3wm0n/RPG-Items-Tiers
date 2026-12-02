@@ -6,9 +6,9 @@
     "SFS"
   ],
   "key": {
-    "G": { "item": "minecraft:ghast_tear" },
-    "F": { "item": "minecraft:blaze_powder" },
-    "S": { "item": "minecraft:string" }
+    "G": "minecraft:ghast_tear",
+    "F": "minecraft:blaze_powder",
+    "S": "minecraft:string"
   },
   "result": {
     "id": "legendarytiers:cleansing_cloth",

@@ -1,8 +1,8 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    { "item": "minecraft:book" },
-    { "item": "legendarytiers:runic_ink" }
+    "minecraft:book",
+    "legendarytiers:runic_ink"
   ],
   "result": {
     "id": "legendarytiers:guide_book",

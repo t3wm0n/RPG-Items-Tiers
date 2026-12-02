@@ -1,13 +1,11 @@
 {
   "itemGroup.legendarytiers": "RPG Items Tiers",
-
   "rarity.legendarytiers.common": "Обычный",
   "rarity.legendarytiers.rare": "Редкий",
   "rarity.legendarytiers.epic": "Эпический",
   "rarity.legendarytiers.legendary": "Легендарный",
   "rarity.legendarytiers.mythic": "Мифический",
   "rarity.legendarytiers.divine": "Божественный",
-
   "item.legendarytiers.broken_item": "Сломанный предмет",
   "item.legendarytiers.runic_ink": "Рунные чернила",
   "item.legendarytiers.nether_ink": "Адские чернила",
@@ -18,10 +16,7 @@
   "item.legendarytiers.tool_stencil": "Трафарет инструментов",
   "item.legendarytiers.shield_stencil": "Трафарет щита",
   "item.legendarytiers.cleansing_cloth": "Очищающий платок",
-
   "block.legendarytiers.runic_table": "Рунный стол",
-
-
   "tooltip.legendarytiers.level": "⬆ Уровень: %s",
   "tooltip.legendarytiers.exp": "🔋 Опыт: %s/%s (%s%%)",
   "tooltip.legendarytiers.broken": "⚠ Требуется починка ⚠",
@@ -33,12 +28,10 @@
   "tooltip.legendarytiers.reroll_button": "Сменить бонусы (случайно)",
   "tooltip.legendarytiers.durability": "Прочность %s%%",
   "tooltip.legendarytiers.charge": "Заряд",
-
   "tooltip.legendarytiers.slot_item": "Инструмент / броня / оружие",
   "tooltip.legendarytiers.slot_ink": "Чернила",
   "tooltip.legendarytiers.slot_stencil": "Трафарет",
   "tooltip.legendarytiers.slot_catalyst": "Катализатор",
-
   "tooltip.legendarytiers.catalyst_rabbit_hide": "Кроличья шкурка: +10% к шансу успеха",
   "tooltip.legendarytiers.catalyst_ghast_tear": "Слеза гаста: +20% к шансу успеха",
   "tooltip.legendarytiers.catalyst_ender_eye": "Око Края: +30% к шансу успеха",
@@ -46,18 +39,14 @@
   "tooltip.legendarytiers.catalyst_echo_shard": "Эхо-осколок: 100% успех для оружия",
   "tooltip.legendarytiers.catalyst_cooked_chorus_fruit": "Приготовленный плод хоруса: 100% успех для инструментов",
   "tooltip.legendarytiers.catalyst_nether_star": "Звезда Нижнего мира: +2 уровня редкости при успехе",
-
   "tooltip.legendarytiers.extrainfo.header": "Доп. информация:",
   "tooltip.legendarytiers.extrainfo.tab1": "✦ Зажмите [Tab] для описания (1/2)",
   "tooltip.legendarytiers.extrainfo.tab2": "✦ [Tab] Страница 2/2",
-
   "message.legendarytiers.reforge_success": "Редкость предмета повышена!",
   "message.legendarytiers.reforge_fail": "Неудача! Редкость не изменилась.",
-
   "item.legendarytiers.guide_book": "Гайд по Legendary Tiers",
   "legendarytiers.guide_book.name": "Гайд Legendary Tiers",
   "legendarytiers.guide_book.landing": "Руководство по рунной перековке и тайнам мира.",
-
   "attribute.name.player.block_break_speed": "Скорость добычи",
   "attribute.name.player.block_interaction_range": "Дальность взаимодействия",
   "attribute.name.player.entity_interaction_range": "Дальность атаки",
@@ -66,9 +55,34 @@
   "attribute.name.generic.arrow_damage": "Урон стрелы",
   "attribute.name.generic.crit_chance": "Шанс критического удара",
   "attribute.name.generic.crit_damage": "Критический урон",
-
   "legendarytiers.tooltip.show_stats": "Бонусы...",
   "legendarytiers.tooltip.show_enchants": "Чары...",
-
-  "legendarytiers.level.up": "Уровень предмета %s повышен до %s!"
+  "legendarytiers.level.up": "Уровень предмета %s повышен до %s!",
+  "rarity.legendarytiers.demon": "Демонический",
+  "tooltip.legendarytiers.extrainfo.other": "Прочее",
+  "curse.legendarytiers.hunger_drain": "Голод бездны",
+  "curse.legendarytiers.hunger_drain.desc": "Каждое использование истощает сытость (%s)",
+  "curse.legendarytiers.blood_price": "Цена крови",
+  "curse.legendarytiers.blood_price.desc": "Каждое использование отнимает %s HP",
+  "curse.legendarytiers.soul_tax": "Налог души",
+  "curse.legendarytiers.soul_tax.desc": "Каждое использование сжигает %s очков опыта (или кровь, если опыта нет)",
+  "curse.legendarytiers.backlash": "Разделённая боль",
+  "curse.legendarytiers.backlash.desc": "Вы получаете %s нанесённого урона",
+  "curse.legendarytiers.no_healing": "Бесплодие",
+  "curse.legendarytiers.no_healing.desc": "Вы не можете лечиться, пока предмет при вас",
+  "curse.legendarytiers.fragile": "Хрупкая плоть",
+  "curse.legendarytiers.fragile.desc": "Вы получаете на %s больше урона",
+  "curse.legendarytiers.leaden": "Свинцовая тяжесть",
+  "curse.legendarytiers.leaden.desc": "Скорость движения снижена на %s",
+  "curse.legendarytiers.decaying": "Тление",
+  "curse.legendarytiers.decaying.desc": "Каждое использование изнашивает предмет ещё на %s",
+  "curse.legendarytiers.durability": "Хрупкий металл",
+  "curse.legendarytiers.durability.desc": "Прочность снижена на %s",
+  "attribute.legendarytiers.spell_power.fire": "Сила огня",
+  "attribute.legendarytiers.spell_power.frost": "Сила льда",
+  "attribute.legendarytiers.spell_power.arcane": "Сила тайной магии",
+  "attribute.legendarytiers.spell_power.lightning": "Сила молнии",
+  "attribute.legendarytiers.spell_power.soul": "Сила душ",
+  "attribute.legendarytiers.spell_power.healing": "Сила исцеления",
+  "attribute.legendarytiers.spell_power.haste": "Скорость заклинаний"
 }
