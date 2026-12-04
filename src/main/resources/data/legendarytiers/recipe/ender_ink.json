@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:ender_pearl",
+    "minecraft:end_rod",
+    "legendarytiers:nether_ink"
+  ],
+  "result": {
+    "id": "legendarytiers:ender_ink",
+    "count": 1
+  }
+}

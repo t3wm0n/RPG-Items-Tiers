@@ -1,0 +1,17 @@
+{
+  "name": "Рунный стол",
+  "category": "legendarytiers:getting_started",
+  "icon": "legendarytiers:runic_table",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Рунный стол — мистический блок, позволяющий перековывать инструменты, броню и оружие для повышения их редкости.$(br)Его можно найти в $(thing)домах викингов$(), которые генерируются в заснеженных биомах."
+    },
+    {
+      "type": "legendarytiers:gui_preview",
+      "title": "Рунный стол: интерфейс",
+      "image": "legendarytiers:textures/gui/runic_table.png",
+      "text": "Интерфейс рунного стола."
+    }
+  ]
+}

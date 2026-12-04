@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:diamond",
+    "minecraft:glow_ink_sac",
+    "minecraft:glowstone_dust"
+  ],
+  "result": {
+    "id": "legendarytiers:runic_ink",
+    "count": 2
+  }
+}

@@ -1,0 +1,55 @@
+
+modLoader="javafml"
+
+loaderVersion="[4,)"
+
+license="All rights reserved"
+
+[[mods]]
+modId = "legendarytiers"
+version = "4.0.0"
+displayName = "RPG Items Tiers (RIT)"
+
+
+description='''
+Tiers mod for RPG gaming.
+Add new structure, attributes.
+Add tiers, quiality and bonuses to tools, weapons, armor.
+New custom tooltips for Tiers Items.
+'''
+
+[[mixins]]
+config="legendarytiers.mixins.json"
+
+
+[[dependencies.legendarytiers]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.legendarytiers]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# Мод напрямую импортирует me.fzzyhmstrs.fzzy_config (RPGITConfig) -> это ЖЁСТКАЯ зависимость.
+# Без записи здесь игрок получит ClassNotFoundException вместо понятного окна "не хватает мода".
+# Проверьте modId и диапазон версий под вашу сборку.
+[[dependencies.legendarytiers]]
+    modId="fzzy_config"
+    type="required"
+    versionRange="[0.7,)"
+    ordering="NONE"
+    side="BOTH"
+
+# Patchouli используется только как данные (assets/.../patchouli_books), код его не импортирует.
+[[dependencies.legendarytiers]]
+    modId="patchouli"
+    type="optional"
+    versionRange="[1.21,)"  # ⚠ Patchouli под 26.3: проверьте версию
+    ordering="NONE"
+    side="BOTH"

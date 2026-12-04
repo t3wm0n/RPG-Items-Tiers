@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:quartz",
+    "minecraft:nether_wart",
+    "legendarytiers:runic_ink"
+  ],
+  "result": {
+    "id": "legendarytiers:nether_ink",
+    "count": 1
+  }
+}
