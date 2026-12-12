@@ -1,0 +1,23 @@
+{
+  "name": "Catalysts",
+  "category": "legendarytiers:reforging",
+  "icon": "minecraft:nether_star",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A catalyst goes into the bottom slot of the table's top half. Only one works at a time.$(br2)Only success consumes it.$(br2)$(li)$(item)Rabbit Hide$(): +10% chance$(li)$(item)Ghast Tear$(): +20% chance$(li)$(item)Eye of Ender$(): +30% chance",
+      "title": "Raise the Chance"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Guarantee success$()$(br2)$(li)$(item)Heart of the Sea$(): armor and shields$(li)$(item)Echo Shard$(): melee weapons$(li)$(item)Popped Chorus Fruit$(): tools$(br2)For other types (bows, staves) these do not guarantee anything."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "minecraft:nether_star",
+      "title": "Nether Star",
+      "text": "On success it adds $(thing)one more step$() of rarity, +2 instead of +1. It works even above the ink's ceiling, but never past Divine. The most valuable catalyst."
+    }
+  ]
+}

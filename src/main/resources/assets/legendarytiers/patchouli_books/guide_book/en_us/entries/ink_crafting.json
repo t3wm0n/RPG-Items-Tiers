@@ -2,21 +2,26 @@
   "name": "Inks",
   "category": "legendarytiers:items",
   "icon": "legendarytiers:runic_ink",
+  "sortnum": 0,
   "pages": [
     {
       "type": "patchouli:crafting",
       "recipe": "legendarytiers:runic_ink",
-      "text": "Runic Ink is made from diamonds, ink sacs, and glowstone dust. It can upgrade items up to $(legendary)Legendary$()."
+      "text": "$(item)Runic Ink$(): diamond, glow ink sac and glowstone dust. Makes 2. Ceiling: $(6)Legendary$()."
     },
     {
       "type": "patchouli:crafting",
       "recipe": "legendarytiers:nether_ink",
-      "text": "Nether Ink is made from quartz, nether wart, and Runic Ink. It can upgrade items up to $(mythic)Mythic$()."
+      "text": "$(item)Nether Ink$(): quartz, nether wart and runic ink. Ceiling: $(c)Mythic$()."
     },
     {
       "type": "patchouli:crafting",
       "recipe": "legendarytiers:ender_ink",
-      "text": "Ender Ink is made from ender pearls, purpur rods, and Nether Ink. It can upgrade items up to $(divine)Divine$()."
+      "text": "$(item)Ender Ink$(): ender pearl, end rod and nether ink. Ceiling: $(d)Divine$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ink is used for both reforging and rerolling. Stack size: 16.$(br2)Runic ink also appears in the chests of rune houses."
     }
   ]
 }

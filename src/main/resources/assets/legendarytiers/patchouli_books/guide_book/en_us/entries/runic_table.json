@@ -2,16 +2,22 @@
   "name": "Runic Table",
   "category": "legendarytiers:getting_started",
   "icon": "legendarytiers:runic_table",
+  "sortnum": 3,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "The Runic Table is a mystical block that allows you to reforge your tools, armor, and weapons to increase their rarity.$(br)It can be found in $(thing)Viking Houses$() generated in snowy biomes."
+      "text": "The Runic Table raises rarity and rerolls bonuses.$(br2)It stands inside $(thing)rune houses$() in snowy biomes. A chest there holds runic ink, stencils, gold, emeralds and ghast tears.$(br2)The table has $(thing)no recipe$(), but you can take it with you: it drops itself when broken, and anything left in its slots spills out nearby.",
+      "title": "Where to Find It"
     },
     {
       "type": "legendarytiers:gui_preview",
-      "title": "Runic table GUI",
+      "title": "Table interface",
       "image": "legendarytiers:textures/gui/runic_table.png",
-      "text": "The Runic Table interface."
+      "text": "Top: item, ink, stencil, catalyst. Bottom: item and ink for rerolling bonuses."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Top half: reforging$()$(br2)Slots: item, ink, stencil, catalyst (optional). Button \"Reforge item\".$(br2)$(bold)Bottom half: rerolling$()$(br2)Slots: item and ink. Button \"Change bonuses (random)\".$(br2)Only items that already have a tier can be placed."
     }
   ]
 }

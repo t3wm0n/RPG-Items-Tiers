@@ -1,0 +1,25 @@
+{
+  "name": "Reforging: Raising Rarity",
+  "category": "legendarytiers:reforging",
+  "icon": "minecraft:anvil",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Reforging raises rarity by one step and $(thing)rerolls all bonuses$(). Level and XP are kept.$(br2)You need: a tiered item, $(thing)ink$() and a $(thing)stencil$() of the right type. A catalyst is optional.$(br2)Ink sets the ceiling: $(item)Runic$() up to Legendary, $(item)Nether$() up to Mythic, $(item)Ender$() up to Divine.",
+      "title": "How It Works"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Success chance$()$(br2)Base 30% + 1% per Luck point + catalyst bonus.$(br2)$(bold)What is spent$()$(br2)Always: 1 ink, 1 stencil and 1 reforge attempt. The catalyst is spent only on success.$(br2)On failure rarity and bonuses stay as they were."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Attempts$()$(br2)Each item has $(thing)3 attempts$(). The tooltip shows what is left (\"Reforge: 2/3\"). Failed tries count too.$(br2)Restore them with a $(item)Cleansing Cloth$(), see the Items section.$(br2)If rarity already equals the ink's ceiling, reforging is unavailable: use better ink."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Which stencil$()$(br2)$(li)Melee weapons: weapon stencil$(li)Bows and crossbows: ranged stencil$(li)Armor and elytra: armor stencil$(li)Tools: tool stencil$(li)Shields: shield stencil$(li)Staves: weapon stencil"
+    }
+  ]
+}

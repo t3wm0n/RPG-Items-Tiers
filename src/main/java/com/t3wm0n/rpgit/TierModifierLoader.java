@@ -179,7 +179,7 @@ public class TierModifierLoader {
 
                 // 2. Рассчитываем итоговое значение с учётом уровня предмета (+1% к значению за уровень)
                 double levelMultiplier = ExperienceUtil.getMultiplier(exp);
-                double value = formatValue(def, baseValue * levelMultiplier);
+                double value = formatValue(def, baseValue); //* levelMultiplier);
 
                 if (max < 0 && value > 0) {
                     value = -value;

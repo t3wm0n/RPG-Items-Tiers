@@ -1,7 +1,7 @@
 {
   "name": "legendarytiers.guide_book.name",
   "landing_text": "legendarytiers.guide_book.landing",
-  "version": "1",
+  "version": "2",
   "use_resource_pack": true,
   "model": "legendarytiers:guide_book",
   "book_texture": "patchouli:textures/gui/book_blue.png",

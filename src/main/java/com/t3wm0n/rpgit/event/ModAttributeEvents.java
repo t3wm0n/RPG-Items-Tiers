@@ -8,6 +8,7 @@ import com.t3wm0n.rpgit.util.TierHelper;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.EquipmentSlotGroup;
 import net.minecraft.world.entity.ai.attributes.Attribute;
 import net.minecraft.world.entity.ai.attributes.Attributes;
@@ -43,7 +44,7 @@ public class ModAttributeEvents {
                     if (info.curse() == DemonCurse.LEADEN) {
                         event.addModifier(Attributes.MOVEMENT_SPEED,
                                 new AttributeModifier(
-                                        ResourceLocation.fromNamespaceAndPath(LegendaryTiers.MOD_ID, "demon_leaden"),
+                                        ResourceLocation.fromNamespaceAndPath(LegendaryTiers.MOD_ID, "demon_leaden" + slotGroup.getSerializedName()),
                                         -info.scaled(),
                                         AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL),
                                 slotGroup);
@@ -83,7 +84,9 @@ public class ModAttributeEvents {
                 double value = entry.value() * levelMultiplier;
 
                 ResourceLocation modifierId = ResourceLocation.fromNamespaceAndPath(
-                        LegendaryTiers.MOD_ID, "tier_mod_" + attrId.getPath());
+                        LegendaryTiers.MOD_ID,
+                        "tier_mod_" + slotGroup.getSerializedName() + "_" + attrId.getPath().replace('.', '_')
+                );
 
                 event.addModifier(attrHolder,
                         new AttributeModifier(modifierId, value, op),
@@ -94,7 +97,14 @@ public class ModAttributeEvents {
 
     private static EquipmentSlotGroup getSlotGroupForItem(ItemStack stack) {
         if (stack.is(ModTags.ARMOR)) {
-            return EquipmentSlotGroup.ARMOR;
+            EquipmentSlot slot = stack.getEquipmentSlot();
+            if (slot == null) {
+                Equipable equipable = Equipable.get(stack);
+                if (equipable != null) {
+                    slot = equipable.getEquipmentSlot();
+                }
+            }
+            return slot != null ? EquipmentSlotGroup.bySlot(slot) : EquipmentSlotGroup.ARMOR;
         } else if (stack.is(ModTags.WEAPON) || stack.is(ModTags.TOOL) || stack.is(ModTags.RANGED_WEAPON)
                 || TierHelper.isMagic(stack)) {
             return EquipmentSlotGroup.MAINHAND;

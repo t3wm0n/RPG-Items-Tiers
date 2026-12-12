@@ -2,6 +2,7 @@ package com.t3wm0n.rpgit.block;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.world.Containers;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.ItemInteractionResult;
@@ -67,5 +68,15 @@ public class RunicTableBlock extends Block implements EntityBlock {
             }
         }
         return InteractionResult.sidedSuccess(level.isClientSide);
+    }
+
+    @Override
+    protected void onRemove(BlockState state, Level level, BlockPos pos, BlockState newState, boolean movedByPiston) {
+        if (!state.is(newState.getBlock())) {
+            if (level.getBlockEntity(pos) instanceof RunicTableBlockEntity be) {
+                Containers.dropContents(level, pos, be);
+            }
+            super.onRemove(state, level, pos, newState, movedByPiston);
+        }
     }
 }

@@ -1,0 +1,30 @@
+{
+  "name": "Bonuses by Type",
+  "category": "legendarytiers:reference",
+  "icon": "minecraft:iron_sword",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Weapons$()$(br2)Damage, attack speed, durability, attack reach, knockback resistance, luck, crit chance and crit damage.$(br2)$(bold)Bows and crossbows$()$(br2)Draw speed, arrow damage, durability, movement speed, luck, plus crit from Epic.",
+      "title": "Weapons & Bows"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Armor$()$(br2)Armor, toughness, health (from Epic), durability, knockback resistance, speed, luck, jump (from Legendary), lower gravity (from Mythic).$(br2)$(bold)Shields$()$(br2)Armor, toughness, health, durability, knockback, luck."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Tools$()$(br2)Mining speed, durability, speed, block reach, attack reach (from Epic), luck."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Staves$()$(br2)Spell power per school (fire, frost, arcane, lightning, soul, healing), spell haste, crit, durability, luck. Requires SpellEngine.$(br2)SpellEngine staves are detected automatically. Others are added with the tag $(item)legendarytiers:magic_weapon$() or the config."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)New attributes$()$(br2)$(li)$(item)Crit chance$(): 1% base$(li)$(item)Crit damage$(): +50% base, total = damage × (1 + value)$(li)$(item)Bow draw speed$(): faster bow charge, noticeable on crossbows only with a big bonus$(li)$(item)Arrow damage$(): arrow damage multiplier, applied before crit",
+      "title": "Mod Attributes"
+    }
+  ]
+}

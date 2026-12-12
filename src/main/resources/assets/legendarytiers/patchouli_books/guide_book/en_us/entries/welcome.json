@@ -1,0 +1,21 @@
+{
+  "name": "Welcome",
+  "category": "legendarytiers:getting_started",
+  "icon": "minecraft:book",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "This mod gives gear a $(thing)rarity$(), $(thing)quality$(), $(thing)levels$() and random $(thing)bonuses$().$(br2)Any weapon, tool, armor piece, shield, bow, crossbow, trident, mace or elytra gets its tier the moment it reaches you: from crafting, a chest, a trade or the ground.$(br2)Creative and spectator players do not get tiers.",
+      "title": "About the Mod"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)An item's journey$()$(br2)1. Find gear and read its tooltip: rarity, quality stars and bonuses.$(br)2. Use it: it gathers experience and levels up, strengthening its bonuses.$(br)3. At the $(thing)Runic Table$() raise its rarity or reroll its bonuses.$(br)4. If durability runs out it becomes $(thing)broken$(), but it can be repaired."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Where next$()$(br2)$(li)\"Rarity & Quality\": chances and bonuses$(li)\"Levels & Experience\": how items grow$(li)\"Broken Items\": what to do on breakage$(li)\"Runic Table & Reforging\": the core mechanic$(li)\"Demon Items\": the rarest and most dangerous$(br2)You receive this book once, the first time you join a world."
+    }
+  ]
+}

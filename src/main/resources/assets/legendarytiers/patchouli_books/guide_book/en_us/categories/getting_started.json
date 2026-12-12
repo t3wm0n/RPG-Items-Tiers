@@ -1,5 +1,6 @@
 {
   "name": "Getting Started",
-  "description": "How to find the Runic Table and begin your journey.",
-  "icon": "legendarytiers:runic_table"
+  "description": "How rarities, levels and breakage work. Read this first.",
+  "icon": "legendarytiers:runic_table",
+  "sortnum": 0
 }

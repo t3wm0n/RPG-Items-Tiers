@@ -1,25 +1,29 @@
 {
-  "name": "Rarities & Levels",
+  "name": "Rarity & Quality",
   "category": "legendarytiers:getting_started",
-  "icon": "minecraft:experience_bottle",
+  "icon": "minecraft:nautilus_shell",
   "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)Item Levels$()$(br2)All equipment begins its journey at $(thing)Level 1$() (0–99 XP).$(br2)By using weapons, tools, and armor in combat or tasks, you earn experience for them. Leveling up grants stronger base attributes and unlocks additional bonus slots."
+      "text": "A tier is rolled once and stored in the item. Chances:$(br2)$(b)Common$() 60%$(br)$(9)Rare$() 29.4%$(br)$(5)Epic$() 8%$(br)$(6)Legendary$() 2%$(br)$(c)Mythic$() 0.5%$(br)$(d)Divine$() 0.1%$(br2)$(4)Demon$(): 0%. It never comes from a normal roll, see the DEMON section.",
+      "title": "Rarities"
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Rarity & Quality$()$(br2)An item's rarity determines its maximum potential, reforge limit, and header color (from $(7)Common$() to $(d)Divine$()).$(br2)The stars below the header indicate the item's $(thing)Quality$(). Higher quality directly increases its stat modifiers."
+      "text": "$(bold)Luck$()$(br2)Each point of the $(thing)Luck$() attribute moves 1 percentage point of chance from Common to Epic and above, split in proportion to their base chances. The amount is configurable.$(br2)Luck also adds 1% to reforge success.$(br2)Sources: the Luck potion, Luck bonuses on gear."
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)Reforging$()$(br2)An item's stats and quality can be altered at the $(thing)Runic Table$().$(br2)Each item has a limited number of reforge charges. However, you can reset the reforge count using a $(item)Cleansing Cloth$()!"
+      "text": "$(bold)Quality$()$(br2)The stars under the name show quality from 0 to 5, with half stars. It depends on how high each bonus rolled in its range and how many bonuses rolled out of the maximum.$(br2)More stars means stronger and richer bonuses. Low-rarity items can also roll $(c)penalties$(): negative values on Common and Rare."
     },
     {
-      "type": "patchouli:crafting",
-      "recipe": "legendarytiers:cleansing_cloth",
-      "text": "The $(item)Cleansing Cloth$() resets the item's reforge charges back to maximum."
+      "type": "patchouli:text",
+      "text": "$(bold)How many bonuses$()$(br2)Common: 1–2$(br)Rare: 2–3$(br)Epic: 2–4$(br)Legendary: 3–4$(br)Mythic: 3–6$(br)Divine: 4–7$(br2)The exact count depends on the item type. Bonuses are random. Each type has its own pool, see the Reference section."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)What gets a tier$()$(br2)Weapons, tridents, maces, tools, bows and crossbows, armor, elytra and shields, plus staves (with SpellEngine, or through a tag or the config).$(br2)Extend the list in the mod config or with datapack tags such as $(item)#legendarytiers:tierable_items$()."
     }
   ]
 }
