@@ -1,0 +1,17 @@
+{
+  "name": "Tooltips",
+  "category": "legendarytiers:reference",
+  "icon": "minecraft:spyglass",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The tooltip shows name and rarity, quality stars, level with an XP bar, a durability bar, remaining reforges and the bonus list.$(br2)$(li)$(bold)Shift$(): detailed bonuses$(li)$(bold)Ctrl$(): enchantments$(li)$(bold)Tab$(): page two (affixes and sockets from other mods, such as Apotheosis)",
+      "title": "What You See"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "A broken item's tooltip shows a red banner, the needed material and the hint \"Repair at an anvil\".$(br2)Demon items show the curse name and description instead of the XP bar.$(br2)The fancy tooltip can be turned off in the config ($(item)enable_custom_tooltips$())."
+    }
+  ]
+}

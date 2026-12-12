@@ -1,0 +1,17 @@
+{
+  "name": "Living With a Curse",
+  "category": "legendarytiers:demon",
+  "icon": "minecraft:totem_of_undying",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Read the tooltip before holding or wearing the item.$(li)Use costs are not charged in creative.$(li)Passive curses (barren, fragile flesh, leaden, hunger on armor) work while the item is in your main hand, off hand or worn. Stash it in your bag and the effect stops.$(li)Brittle Metal breaks an item fast: stock repair materials first.",
+      "title": "Tips"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Choosing$()$(br2)Items pay off most when you can work around the curse: for example Blood Price on a pickaxe with huge mining speed, or Leaden Weight on a bow you fire standing still.$(br2)Shared Pain and Barren are best kept on an item you draw for a single fight."
+    }
+  ]
+}

@@ -6,6 +6,9 @@
   ],
   "result": {
     "id": "legendarytiers:guide_book",
+    "components": {
+      "patchouli:book": "legendarytiers:guide_book"
+    },
     "count": 1
   }
 }

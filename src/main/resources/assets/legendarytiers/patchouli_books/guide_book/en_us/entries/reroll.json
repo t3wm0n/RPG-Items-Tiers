@@ -1,0 +1,21 @@
+{
+  "name": "Rerolling Bonuses",
+  "category": "legendarytiers:reforging",
+  "icon": "minecraft:grindstone",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "The bottom half of the table rerolls bonuses without changing rarity.$(br2)It needs only the item and matching ink. $(thing)No stencil$(), $(thing)no attempts spent$(), success is guaranteed.$(br2)The ink is consumed. The result is random and may be worse than before.",
+      "title": "Reroll"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Which ink fits$()$(br2)$(li)$(item)Runic$(): Common, Rare, Epic$(li)$(item)Nether$(): Legendary, Mythic$(li)$(item)Ender$(): Divine$(br2)Ink of the wrong tier is refused. Item level and XP are kept."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Tips$()$(br2)$(li)Reroll to chase specific bonuses on a high-rarity item.$(li)Reforge first, reroll later: reforging already rerolls bonuses.$(li)Demon items can be neither reforged nor rerolled."
+    }
+  ]
+}

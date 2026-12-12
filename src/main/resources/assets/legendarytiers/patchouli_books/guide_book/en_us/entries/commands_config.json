@@ -1,0 +1,22 @@
+{
+  "name": "Commands & Settings",
+  "category": "legendarytiers:reference",
+  "icon": "minecraft:command_block",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Command$()$(br2)$(item)/legendary set <rarity> <level>$()$(br2)Changes the item in your main hand. Level 1 to 100. Requires operator permissions. Creative items do not get tiers by themselves, so use this command.$(br2)Rarities: common, rare, epic, legendary, mythic, divine. demon works too (level is ignored).",
+      "title": "Command"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Settings$()$(br2)Config file and in-game config screen (Fzzy Config):$(li)Luck effect on rarity$(li)Extra items and item types$(li)XP for ores, mobs, armor$(li)Repair materials$(li)Curse strength$(li)Custom tooltips",
+      "title": "Settings"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Datapacks$()$(br2)$(li)Item tags: $(item)tierable_items$(), $(item)weapon$(), $(item)ranged_weapon$(), $(item)armor$(), $(item)tool$(), $(item)shield$(), $(item)magic_weapon$()$(li)$(item)data/legendarytiers/loot_modifiers/tier_loot.json$(): stencil chance, DEMON chance and chest list$(li)Villager stencil trades"
+    }
+  ]
+}

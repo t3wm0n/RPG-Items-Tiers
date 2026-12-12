@@ -1,0 +1,17 @@
+{
+  "name": "Cleansing Cloth",
+  "category": "legendarytiers:items",
+  "icon": "legendarytiers:cleansing_cloth",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "legendarytiers:cleansing_cloth",
+      "text": "String, blaze powder and a ghast tear."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Hold the cloth in one hand and the item in the other, then right-click. The item's reforge counter resets to zero, giving all 3 attempts back. The cloth is consumed.$(br2)If the item has no spent attempts, nothing happens and the cloth is kept."
+    }
+  ]
+}

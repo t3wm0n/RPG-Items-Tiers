@@ -1,5 +1,6 @@
 {
   "name": "Items & Recipes",
-  "description": "Ink crafting, stencils, and catalysts.",
-  "icon": "legendarytiers:runic_ink"
+  "description": "Inks, stencils, catalysts and the cleansing cloth.",
+  "icon": "legendarytiers:nether_ink",
+  "sortnum": 2
 }

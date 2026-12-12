@@ -1,0 +1,22 @@
+{
+  "name": "Команды и настройки",
+  "category": "legendarytiers:reference",
+  "icon": "minecraft:command_block",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Команда$()$(br2)$(item)/legendary set <редкость> <уровень>$()$(br2)Меняет предмет в главной руке. Уровень от 1 до 100. Нужны права оператора. Креативные предметы тир сами не получают, так что используйте команду.$(br2)Редкости: common, rare, epic, legendary, mythic, divine. Работает и demon (уровень игнорируется).",
+      "title": "Команда"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Настройки$()$(br2)Файл настроек и экран настроек в игре (Fzzy Config): $(li)Шанс удачи на редкость$(li)Доп. предметы и типы предметов$(li)Опыт за руды, мобов, броню$(li)Материалы ремонта$(li)Сила проклятий$(li)Кастомные тултипы",
+      "title": "Настройки"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Датапаки$()$(br2)$(li)Теги предметов: $(item)tierable_items$(), $(item)weapon$(), $(item)ranged_weapon$(), $(item)armor$(), $(item)tool$(), $(item)shield$(), $(item)magic_weapon$()$(li)$(item)data/legendarytiers/loot_modifiers/tier_loot.json$(): шанс трафарета, шанс DEMON и список сундуков$(li)Сделки жителей с трафаретами"
+    }
+  ]
+}

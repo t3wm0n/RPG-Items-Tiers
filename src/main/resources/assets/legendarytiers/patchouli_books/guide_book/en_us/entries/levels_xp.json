@@ -1,0 +1,21 @@
+{
+  "name": "Levels & Experience",
+  "category": "legendarytiers:getting_started",
+  "icon": "minecraft:experience_bottle",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Every item starts at $(thing)level 1$(). Experience is stored in the item, not in the player.$(br2)Level 2 needs 100 XP. After that the requirement grows 5% per level (up to 25), then 4%.$(br2)Each level adds +1% to all bonuses and to durability. You hear a sound and get a chat message on level up.",
+      "title": "Levels"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Where XP comes from$()$(br2)$(li)$(item)Pickaxe$(): ores 3–10 XP (coal 3, iron 4, gold 5, diamond 7, debris 10), stone 1$(li)$(item)Axe$(): wood 2$(li)$(item)Shovel$(): 1$(li)$(item)Hoe$(): tilling soil, 1$(br2)The tool must be the right one for the block."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(item)Weapons and bows$(): half the mob's max health per kill (minimum 1)$(li)Spawner mobs give only $(thing)25%$()$(li)Axes get half$(li)$(item)Armor$(): every worn piece gains XP from damage you take$(br2)All values are configurable."
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 {
   "name": "Начало пути",
-  "description": "Как найти рунный стол и начать своё путешествие.",
-  "icon": "legendarytiers:runic_table"
+  "description": "Как устроены редкости, уровни и поломки. Читайте первым.",
+  "icon": "legendarytiers:runic_table",
+  "sortnum": 0
 }

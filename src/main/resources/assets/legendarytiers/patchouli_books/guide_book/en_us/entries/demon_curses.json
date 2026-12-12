@@ -1,0 +1,27 @@
+{
+  "name": "Curses",
+  "category": "legendarytiers:demon",
+  "icon": "minecraft:wither_rose",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A fitting curse is rolled by item type. Strength is multiplied by the $(item)curse_strength$() setting.$(br2)$(c)Hunger of the Abyss$(): each use drains hunger. On armor and shields it drains constantly.$(br2)$(c)Blood Price$(): each use costs 1 HP.$(br2)$(c)Soul Tax$(): each use burns 3 XP points, or 0.5 HP if you have none.",
+      "title": "Curses, 1/3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(c)Shared Pain$(): you take 25% of the damage you deal.$(br2)$(c)Barren$(): while the item is on you, healing is fully disabled: regeneration, potions and food do not heal.$(br2)$(c)Fragile Flesh$(): you take 35% more damage.",
+      "title": "Curses, 2/3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(c)Leaden Weight$(): movement speed is 25% lower.$(br2)$(c)Decay$(): each use wears the item by 2 extra durability.$(br2)$(c)Brittle Metal$(): durability is 90% lower.",
+      "title": "Curses, 3/3"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Which type gets which$()$(br2)$(li)All types: hunger, barren, fragile flesh, leaden, brittle metal$(li)Not armor or shields: blood price, soul tax, decay$(li)Weapons, bows, staves only: shared pain$(br2)Curses never kill: health will not drop below 1."
+    }
+  ]
+}

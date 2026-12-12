@@ -1,0 +1,25 @@
+{
+  "name": "Broken Items",
+  "category": "legendarytiers:getting_started",
+  "icon": "legendarytiers:broken_item",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "When a tiered item runs out of durability it does not vanish: it turns into a $(thing)Broken Item$() and stays in your inventory (or drops nearby).$(br2)Everything is kept: rarity, bonuses, level, XP, enchantments, name and reforge count.$(br2)A broken item cannot attack, mine or be used.",
+      "title": "Breakage"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Repair at an anvil$()$(br2)Put the broken item on the left and the repair material on the right. The material is the same one that repairs the original: diamonds for a diamond pickaxe, iron for an iron one, and so on.$(br2)You get the original item back at full durability with all its bonuses."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)How much material$()$(br2)Base: sword 2, pickaxe and axe 3, hoe 2, shovel 1, mace 2, helmet 5, chestplate 8, leggings 7, boots 4. Other items scale with durability (2 to 16).$(br2)$(thing)+1$() material per 10 item levels (configurable), up to 64."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)XP cost$()$(br2)Materials + rarity number (Common 0, Rare 1 … Divine 5, Demon 6) + 1.2 × total enchantment levels, at least 1 level.$(br2)Tip: watch durability and repair early. Fragile items are best saved for important work."
+    }
+  ]
+}

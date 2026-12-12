@@ -2,10 +2,16 @@
   "name": "Stencils",
   "category": "legendarytiers:items",
   "icon": "legendarytiers:tool_stencil",
+  "sortnum": 1,
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Stencils are required for reforging. They can be purchased from expert-level Toolsmith, Weaponsmith, or Armorer villagers.$(br)They can also be rarely found in dungeon chests."
+      "text": "One stencil is needed per reforge attempt. Stack size: 3.$(br2)Five kinds: weapon, ranged, armor, tool, shield.$(br2)$(bold)Trading$() (level 3 villagers, for emeralds, up to 3 times):$(li)Toolsmith: tool, 25$(li)Weaponsmith: weapon 25, ranged 28$(li)Armorer: armor 20, shield 15",
+      "title": "Where to Get Them"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Also$()$(br2)$(li)Rune house chests: 45% chance of one random stencil$(li)Any loot chest: 5% chance that a random stencil is added$(br2)Stencils cannot be crafted."
     }
   ]
 }

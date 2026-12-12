@@ -1,0 +1,26 @@
+{
+  "name": "What Is DEMON",
+  "category": "legendarytiers:demon",
+  "icon": "minecraft:wither_skeleton_skull",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "A $(4)Demon$() item grants $(thing)one$() maximum advantage and carries $(thing)one$() curse.$(br2)The bonus is always at the edge of its range: for example +80% damage on a weapon or +20 health on armor. Quality is always 5 stars.$(br2)The price: a curse that cannot be removed.",
+      "title": "Power and Price"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Traits$()$(br2)$(li)No levels or XP$(li)Cannot be reforged or rerolled (the table does nothing)$(li)The curse cannot be lifted, only abandoned$(li)Curse name and description replace the XP bar in the tooltip"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Where to find them$()$(br2)Only in dungeon chests. Any item that can get a tier becomes DEMON with a $(thing)3%$() chance. Luck has no effect.$(br2)They cannot be crafted, bought, dropped by mobs or produced by reforging.",
+      "title": "Sources"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Qualifying chests:$(br2)$(li)Monster rooms$(li)Strongholds and ancient cities$(li)Bastions and nether fortresses$(li)End cities$(li)Woodland mansions$(li)Trial chambers$(li)Jungle temples and desert pyramids$(br2)The list can be changed in $(item)tier_loot.json$()."
+    }
+  ]
+}
